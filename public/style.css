@@ -1,0 +1,31 @@
+.login{
+    background-color: yellowgreen;
+    padding: 20px;
+    align-items: center;
+    align-content: center;
+    align-self: center;
+    border: 20px;
+    color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vw;
+}
+input[type="submit"]{
+    background-color: yellow;
+    font-size: 9vw;
+}
+input[type="text"]{
+    background-color: blanchedalmond;
+    width: 50vw;
+    height: 10vw;
+    font-size: 10vw;
+}
+body{
+    background-color: rebeccapurple;
+
+}
+label{
+    font-size: 10vw;
+}
